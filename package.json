@@ -1,0 +1,19 @@
+{
+  "name": "iron-empire-master-server",
+  "version": "2.0.0",
+  "description": "Node.js + MongoDB Master / Directory Server (Máy Chủ Trung Gian) for Iron Empire (Đế Chế Thiết Giáp)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check index.js && node --check src/config.js && node --check src/db.js && node --check src/serverModel.js && node --check src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongodb": "^6.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
